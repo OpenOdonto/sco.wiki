@@ -31,7 +31,9 @@ Cadastro de telefones simplificado ( associado a pessoa ) difundido aos demais c
 <br/><br/>
 
 ![register-odonto-screen](https://drive.google.com/uc?export=view&id=0B-d5JP-RE3s0T0JKOGJaWS16Rnc)
-Formulário Gráfico padrão de odontograma.
+Formulário Gráfico padrão de odontograma.<br/>
+**O odontograma funciona corretamente apenas no FIREFOX.**<br/>
+**The dental chart ony work properly on FIREFOX.**<br/>
 <br/><br/>
 
 ![register-many-ondonto-screen](https://drive.google.com/uc?export=view&id=0B-d5JP-RE3s0cVRSUy1heG9zQWc)
