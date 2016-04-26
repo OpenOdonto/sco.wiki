@@ -7,3 +7,5 @@ We only explain this one.<br/>
   _'Binary Distributions' : 'Core' : 'zip'_
 
 * Extract the zip file (to c:/tomcat7, for instance)
+
+The next step should be [https://github.com/OpenOdonto/sco/wiki/Deploy-Application](to deploy) the application.
