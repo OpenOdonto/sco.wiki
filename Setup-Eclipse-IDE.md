@@ -31,7 +31,7 @@ Whenever changes occur on pom.xml, you must run the command:<br/>
 
 #### Configure Java Project
 
-1. On Menu _File > Import..._ choose _General > Existing Projects into Workspace_ to import the project:
+1. On Menu _File > Import..._ choose _General > Existing Projects into Workspace_ to import the project:<br/>
 ![import-project-screen](https://drive.google.com/uc?export=view&id=0B-d5JP-RE3s0bHZteDl3NWR1QVU)
 
 2. On _Servers_ tab, right mouse click on _Tomcat v7.0 Server at localhost_ and add project _openodonto-web_:<br/>
