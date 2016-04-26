@@ -11,9 +11,9 @@ Prerequisites:
 * Apache Maven (properly configured)
 
 Let's build:
-* Download and configure Apache Maven
 
-* Clone the 'sco' repository
+* Clone the 'sco' repository<br/>
+  `git clone https://github.com/OpenOdonto/sco.git`
 
 * On sco root path, run:<br>
   `mvn clean install`
