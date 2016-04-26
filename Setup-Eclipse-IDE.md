@@ -53,7 +53,7 @@ Whenever changes occur on pom.xml, you must run the command:<br/>
 1. Then, run it, on _Servers_ tab:<br/>
 ![running-screen](https://drive.google.com/uc?export=view&id=0B-d5JP-RE3s0bXZ1ZEUwckgwa00)
 
-2. Open [http://localhost:8080/openodonto in your browser](http://localhost:8080/openodonto) in your browser
+2. Open [http://localhost:8080/openodonto](http://localhost:8080/openodonto) in your browser
 
-3. Login first time with _user_:`admin` and _password_:`admin` (as defined on Setup Database tutorial):<br/>
+3. Login first time with _user_:`admin` and _password_:`admin` (as defined on _Setup Database tutorial_):<br/>
 ![home-screen](https://drive.google.com/uc?export=view&id=0B-d5JP-RE3s0QXJjME9EY0REREU)
