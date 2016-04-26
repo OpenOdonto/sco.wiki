@@ -11,7 +11,7 @@ To ensure that the application finds the database, we need to configure that.
 
 #### Setup the Database Conncetion
 1. Download the example configuration file [HERE](https://github.com/OpenOdonto/sco/raw/master/openodonto-web/src/main/resources/openodonto.properties)
-2. Copy the _'openodonto.properties'_ to TOMCAT_HOME/conf (_c:\tomcat7\conf\openodonto.properties_)
+2. Copy the _'openodonto.properties'_ to _c:\tomcat7\conf\openodonto.properties_
 3. Edit the configuration file, setting the access info about your MySql Database (like, username and password)
 
 #### Deploy and Run
