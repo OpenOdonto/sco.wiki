@@ -7,6 +7,9 @@ You can also download a ready war file [HERE](https://github.com/OpenOdonto/sco/
 Or do it yourself, from source code.<br/>
 This project use [Apache Maven<sup>TM<sup>](https://maven.apache.org/) to building.
 
+Prerequisites:
+* Apache Maven (properly configured)
+
 Let's build:
 * Download and configure Apache Maven
 
