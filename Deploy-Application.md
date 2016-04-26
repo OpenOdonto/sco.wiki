@@ -20,6 +20,7 @@ To ensure that the application finds the database, we need to configure that.
 
 #### Open Application on Browser
 1. Open [http://localhost:8080/openodonto](http://localhost:8080/openodonto) in your browser
+2. Login first time with _user:_`admin` and _password:_`admin` (as defined on _Setup Database_ tutorial)
 
 You should see something like:
 ![start-screen](https://drive.google.com/uc?export=view&id=0B-d5JP-RE3s0QXJjME9EY0REREU)
